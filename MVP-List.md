@@ -1,9 +1,3 @@
-CRUD FEATURES:
-- GET
-- POST
-- UPDATE
-- DELETE
-
 # Notes
 
 - Users can access all of their notes
