@@ -12,6 +12,8 @@
 
 ## /signup
 
+- POST: Create a new user id and password
+
 # Notes Endpoints
 
 ## /me/notebooks
