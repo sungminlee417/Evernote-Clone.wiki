@@ -17,7 +17,12 @@
 ## /me/notebooks
 
 - GET: Return all of current user's notebooks
+- POST: Create a new notebook in current user's account
+- DELETE: Delete a certain notebook in current user's account
 
 ## /me/notebooks/:notebookId
 
 - GET: Returns user's notebook by notebook ID
+- PUT: Update user's notebook by notebook ID
+- DELETE: Delete a user's notebook by notebook ID
+
