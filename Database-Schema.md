@@ -1,1 +1,1 @@
-[Evernote-Clone.pdf](https://github.com/sungminlee417/Evernote-Clone/files/9832782/Evernote-Clone.pdf)
+![Evernote-Clone](https://user-images.githubusercontent.com/111712680/197025568-ebc77859-8a43-4e0b-b5e0-9acf7c1e017c.png)
