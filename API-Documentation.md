@@ -44,7 +44,7 @@
 - GET: Return all of current user's tasks
 - POST: Create a new task in current user's account
 
-## /me/tasks/:tasksId
+## /me/tasks/:taskId
 - GET: Return user's task by task ID
 - PUT: Update user's task by task ID 
 - DELETE: Delete a user's task by task ID
