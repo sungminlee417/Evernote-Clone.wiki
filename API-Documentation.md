@@ -40,11 +40,11 @@
 
 # Task Endpoints
 
-## /me/notebooks/:notebookId/tasks
+## /me/tasks
 - GET: Return all of current user's tasks
 - POST: Create a new task in current user's account
 
-## /me/notebooks/:notebookdId/tasks/:tasksId
+## /me/tasks/:tasksId
 - GET: Return user's task by task ID
 - PUT: Update user's task by task ID 
 - DELETE: Delete a user's task by task ID
