@@ -56,7 +56,7 @@
 - GET: Return all of current user's tags
 - POST: Create a new tag in current user's account
 
-## /me/tags/:tagsId
+## /me/tags/:tagId
 
 - GET: Return user's tag by tag ID
 - PUT: Update user's tag by tag ID
